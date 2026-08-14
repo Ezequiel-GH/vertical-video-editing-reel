@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-08-14",
+  "title": "Ezequiel GH vertical editing reel",
+  "primary_deliverable": {
+    "file": "ezequiel-gh-vertical-editing-reel.mp4",
+    "bytes": 21098194,
+    "duration_seconds": 15.0,
+    "frames": 450,
+    "resolution": "1080x1920",
+    "frame_rate": 30,
+    "video_codec": "H.264 High Profile",
+    "audio_codec": "AAC LC stereo 48000 Hz",
+    "integrated_loudness_lufs": -14.6,
+    "loudness_range_lu": 2.1,
+    "true_peak_dbfs": -0.9,
+    "full_decode_passed": true,
+    "visual_contact_sheet_passed": true,
+    "sha256": "c14078bf765cd7041e13e40e5f872f4daf75ad262b60c55ac87109bd9d95b8b1"
+  },
+  "source_manifest": "stock-sources.json",
+  "source_license": "https://www.pexels.com/license/",
+  "protected_client_assets_used": false,
+  "generative_ai_footage_used": false,
+  "original_audio": true,
+  "render_script": {
+    "file": "render_reel.py",
+    "sha256": "a682c005b578a3ccc5a61a2e67f7182f13d3e499920ee571c77705e995ff648d"
+  }
+}

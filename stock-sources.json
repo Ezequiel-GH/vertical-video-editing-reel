@@ -1,0 +1,47 @@
+{
+  "license": "https://www.pexels.com/license/",
+  "sources": [
+    {
+      "file": "autumn.mp4",
+      "page": "https://www.pexels.com/video/colorful-rhodope-mountains-aerial-view-in-autumn-34533128/",
+      "download": "https://videos.pexels.com/video-files/34533128/14631522_2560_1440_60fps.mp4",
+      "creator": "Sergey Guk"
+    },
+    {
+      "file": "elephant.mp4",
+      "page": "https://www.pexels.com/video/elephants-enjoying-a-refreshing-water-spray-36435680/",
+      "download": "https://videos.pexels.com/video-files/36435680/15450209_2560_1440_30fps.mp4",
+      "creator": "Pexels contributor"
+    },
+    {
+      "file": "drift.mp4",
+      "page": "https://www.pexels.com/video/racing-cars-drifting-in-slow-motion-10825391/",
+      "download": "https://videos.pexels.com/video-files/10825391/10825391-hd_1920_1080_24fps.mp4",
+      "creator": "Pexels contributor"
+    },
+    {
+      "file": "skydiving.mp4",
+      "page": "https://www.pexels.com/video/two-men-skydiving-11376704/",
+      "download": "https://videos.pexels.com/video-files/11376704/11376704-hd_1920_1080_30fps.mp4",
+      "creator": "Pexels contributor"
+    },
+    {
+      "file": "snowboard.mp4",
+      "page": "https://www.pexels.com/video/pov-snow-slider-6920310/",
+      "download": "https://videos.pexels.com/video-files/6920310/6920310-uhd_2560_1440_30fps.mp4",
+      "creator": "Pexels contributor"
+    },
+    {
+      "file": "motocross.mp4",
+      "page": "https://www.pexels.com/video/athlete-on-motocross-motorcycle-12295788/",
+      "download": "https://videos.pexels.com/video-files/12295788/12295788-hd_1920_1080_24fps.mp4",
+      "creator": "Pexels contributor"
+    },
+    {
+      "file": "boxing.mp4",
+      "page": "https://www.pexels.com/video/man-hitting-focus-mitts-6296440/",
+      "download": "https://videos.pexels.com/video-files/6296440/6296440-hd_1920_1080_25fps.mp4",
+      "creator": "Pexels contributor"
+    }
+  ]
+}
